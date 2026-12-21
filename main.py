@@ -4,8 +4,8 @@ Python standard library only; writes /output/entry.txt."""
 import os
 
 TEXT = (
-    "AI stocks win the next 12 months: earnings can grow into today's "
-    "multiples, while Bitcoin's price must be carried by belief alone."
+    "AI stocks win the next 12 months: earnings can grow into the price, "
+    "while Bitcoin must recruit a richer believer every month."
 )
 
 

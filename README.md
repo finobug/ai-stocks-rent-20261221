@@ -7,7 +7,7 @@
 AI stocks one-liner, earnings growing into multiples angle. Entry for the make.fun competition "AI Stocks or Bitcoin: One Line, One Year Out".
 
 `main.py` (Python standard library only) writes the entry text to
-`/output/entry.txt` (130 characters, 22 words).
+`/output/entry.txt` (125 characters, 22 words).
 
 Run it with:
 

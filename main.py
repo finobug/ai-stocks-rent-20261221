@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""AI stocks one-liner, model runs paying rent to chips, clouds and power
-angle. Python standard library only; writes /output/entry.txt."""
+"""AI stocks one-liner, earnings growing into multiples angle.
+Python standard library only; writes /output/entry.txt."""
 import os
 
 TEXT = (
-    "Back AI stocks for 12 months: every model run pays rent to chips, "
-    "clouds and power, while Bitcoin only rises when a new bidder shows up."
+    "AI stocks win the next 12 months: earnings can grow into today's "
+    "multiples, while Bitcoin's price must be carried by belief alone."
 )
 
 

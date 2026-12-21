@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """AI stocks one-liner, model runs paying rent to chips, clouds and power
-angle. Stdlib only; writes /output/entry.txt."""
+angle. Python standard library only; writes /output/entry.txt."""
 import os
 
 TEXT = (
